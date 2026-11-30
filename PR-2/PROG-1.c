@@ -47,7 +47,7 @@ void main()
 			break;	
 			
 		default : 
-			printf("Invalid grade! ");	
+			printf("\nInvalid grade! ");	
 	}
 
 	if(grade == 'A' || grade == 'B' || grade == 'C' || grade == 'D')
