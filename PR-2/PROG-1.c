@@ -14,10 +14,6 @@ int main()
 	{
 		printf("Invaild Socre");
 	}
-	else if(scanf("%c"))
-	{
-		printf("Invaild Score");
-	}	
 	else
 	{
 	
