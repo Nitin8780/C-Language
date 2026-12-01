@@ -10,12 +10,23 @@ int main()
 	printf("Enter Your Score :");
 	scanf("%d",&score);
 	
+	if(score<=0 || score>=100)
+	{
+		printf("Invaild Socre");
+	}
+	else if(scanf("%c"))
+	{
+		printf("Invaild Score");
+	}	
+	else
+	{
+	
 	grade=(score>=91 && score<100)?'A' :
-										 (score>=81 && score<=90)?'B' :
-										 								(score>=65 && score<=80)?'C' :
-																		 								(score>=51 && score<=64)?'D' :
-																										 							(score>=41 && score<=50)?'E' : 
-																																	 							(score>0 && score<=40)?'F':'X';
+	    (score>=81 && score<=90)?'B' :
+		(score>=65 && score<=80)?'C' :
+		(score>=51 && score<=64)?'D' :
+ 		(score>=41 && score<=50)?'E' : 
+		(score>=0 && score<=40)?'F':'X';
 																										 							
 	printf("Your Grade is : %c\n",grade);
 	
@@ -46,7 +57,7 @@ int main()
 	{
 		printf("\nPlease try again next time");
 	}
-	
+ }
 	
 
 }
